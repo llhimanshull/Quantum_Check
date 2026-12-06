@@ -71,8 +71,9 @@ function renderReport(report) {
     setText('#certificate-stamp', `Observed ${new Date().toLocaleString()} · ${report.distinctAddressesObserved} address(es)`);
   }
   renderCertificates(report.certificates.certificates);
-  setText('#probe-summary', `Scanner-profile result: ${text(exchange.verdict).replaceAll('_', ' ')}. Capability probes: ${text(exchange.capabilityVerdict).replaceAll('_', ' ')}. Java/OpenSSL leaf fingerprint match: ${text(exchange.javaOpenSslFingerprintMatches)}.`);
-  renderProbes(exchange.probes);
+  const keyExchange = report.keyExchange;
+  setText('#probe-summary', `Scanner-profile result: ${text(keyExchange.verdict).replaceAll('_', ' ')}. Capability probes: ${text(keyExchange.capabilityVerdict).replaceAll('_', ' ')}. Java/OpenSSL leaf fingerprint match: ${text(keyExchange.javaOpenSslFingerprintMatches)}.`);
+  renderProbes(keyExchange.probes);
   setText('#observation-notice', report.observationNotice);
 }
 
