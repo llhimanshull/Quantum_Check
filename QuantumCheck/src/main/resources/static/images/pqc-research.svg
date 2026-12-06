@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 618" role="img" aria-labelledby="title desc">
+  <title id="title">Cryptography research illustration</title>
+  <desc id="desc">An abstract network of connected points surrounding a glowing keyhole.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10141c"/><stop offset="1" stop-color="#252525"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#e8ff59" stop-opacity=".28"/><stop offset="1" stop-color="#e8ff59" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1000" height="618" rx="30" fill="url(#bg)"/>
+  <circle cx="510" cy="300" r="260" fill="url(#glow)"/>
+  <g fill="none" stroke="#b7c58b" stroke-opacity=".47" stroke-width="2">
+    <path d="M85 95 250 155 410 78 545 160 730 93 900 175M85 95l90 210 75-150 120 225 140-220 125 175 90-242 170 82M175 305 90 490l180-80 130 100 135-220 130 200 155-115 80 115M250 155l20 255m140-332 0 432m135-350 5 250m120-75 15-242m140 82 0 280"/>
+  </g>
+  <g fill="#e8ff59">
+    <circle cx="85" cy="95" r="6"/><circle cx="250" cy="155" r="6"/><circle cx="410" cy="78" r="6"/><circle cx="545" cy="160" r="6"/><circle cx="730" cy="93" r="6"/><circle cx="900" cy="175" r="6"/><circle cx="175" cy="305" r="5"/><circle cx="270" cy="410" r="5"/><circle cx="400" cy="510" r="5"/><circle cx="670" cy="400" r="5"/><circle cx="825" cy="285" r="5"/><circle cx="900" cy="500" r="5"/>
+  </g>
+  <g transform="translate(432 180)" fill="none" stroke="#f4f4f4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 95V70a56 56 0 0 1 112 0v25"/>
+    <rect x="0" y="94" width="156" height="144" rx="22" fill="#20231b" stroke="#e8ff59"/>
+    <circle cx="78" cy="151" r="13" fill="#e8ff59" stroke="none"/>
+    <path d="m78 164-10 34h20z" fill="#e8ff59" stroke="none"/>
+  </g>
+  <text x="48" y="566" fill="#bcbcbc" font-family="monospace" font-size="17" letter-spacing="3">RESEARCH · RESILIENCE · TRANSITION</text>
+</svg>

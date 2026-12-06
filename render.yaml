@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: quantum-check
+    runtime: docker
+    plan: free
+    branch: main
+    rootDir: QuantumCheck
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /actuator/health
+    autoDeploy: true

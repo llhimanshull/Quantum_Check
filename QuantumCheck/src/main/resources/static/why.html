@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Why post-quantum readiness matters — QuantumCheck</title>
+  <link rel="preload" href="/fonts/NectoMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <header class="site-header page-width">
+    <a class="wordmark" href="/">QuantumCheck</a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="/">Scan</a><a class="nav-current" href="/why.html">Why now</a></nav>
+  </header>
+  <main class="page-width why-main">
+    <section class="why-hero" aria-labelledby="why-title">
+      <div class="why-intro">
+        <p class="eyebrow">WHY THIS SCANNER EXISTS</p>
+        <h1 id="why-title">A calm, practical start to a long transition.</h1>
+        <p>Post-quantum cryptography is a planned migration, not proof that today's internet encryption has suddenly failed. This page gathers the research and browser changes behind the scanner.</p>
+        <a class="button-primary inline-button" href="/">Scan a website <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="research-image">
+        <img src="/images/pqc-research.svg" alt="Abstract network lines and nodes around a central keyhole, representing cryptographic research and transition planning">
+        <figcaption>Illustration created for QuantumCheck</figcaption>
+      </figure>
+    </section>
+
+    <section class="news-section" aria-labelledby="news-title">
+      <div class="section-heading"><div><p class="eyebrow">RESEARCH &amp; POLICY</p><h2 id="news-title">What changed—and what did not</h2></div></div>
+      <div class="news-list">
+        <article class="news-card">
+          <p class="news-meta">OPENAI + ANTHROPIC · DECEMBER 5, 2026</p>
+          <h3>Recent cryptanalysis calls for preparation, not panic</h3>
+          <blockquote>“These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.”</blockquote>
+          <p>The joint statement supports moving faster on post-quantum migration while saying the reported weaknesses are not an immediate public threat.</p>
+          <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noreferrer">Read the joint statement <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="news-card">
+          <p class="news-meta">ANTHROPIC RESEARCH · JULY 28, 2026</p>
+          <h3>A result about one proposal is not a verdict on all post-quantum cryptography</h3>
+          <blockquote>“They do not currently affect any production systems.”</blockquote>
+          <p>Anthropic described an improved attack on HAWK, a post-quantum signature proposal. The finding was specific to HAWK and did not apply to other NIST post-quantum signature candidates.</p>
+          <a href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses" target="_blank" rel="noreferrer">Read Anthropic’s research note <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="news-card">
+          <p class="news-meta">GOOGLE CHROME · POLICY DATE: MARCH 15, 2027</p>
+          <h3>A certificate-chain change for Chrome</h3>
+          <p>Google says Chrome plans to stop trusting CA keys using ECDSA P-256 from March 15, 2027. Affected site owners should work with their certificate authority or host to replace the chain. This is separate from hybrid key exchange and does not show that P-256 has been practically broken.</p>
+          <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" target="_blank" rel="noreferrer">Read Chrome’s announcement <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="built-section" aria-labelledby="built-title">
+      <p class="eyebrow">WHY QUANTUMCHECK</p>
+      <h2 id="built-title">Make the first check easier to understand.</h2>
+      <p>A site owner needs to know which certificate chain and key exchange were seen on a live connection. QuantumCheck shows those observations separately, keeps the technical evidence available, and avoids pretending one scan predicts every browser, region, or server behind a domain.</p>
+      <a href="/">Check a hostname <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer page-width">
+    <a href="/">QuantumCheck</a>
+    <span>Point-in-time observations · no universal browser verdict</span>
+    <a href="/fonts/OFL.txt">Necto Mono · SIL Open Font License</a>
+  </footer>
+</body>
+</html>

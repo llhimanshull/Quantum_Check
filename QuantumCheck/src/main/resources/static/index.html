@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>QuantumCheck — Website scan</title>
+  <link rel="preload" href="/fonts/NectoMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <header class="site-header page-width">
+    <a class="wordmark" href="/" aria-label="QuantumCheck home">QuantumCheck</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="nav-current" href="/">Scan</a>
+      <a href="/why.html">Why now</a>
+    </nav>
+  </header>
+
+  <main class="page-width home-main">
+    <section class="scan-home" aria-labelledby="page-title">
+      <p class="eyebrow">Post-quantum transition scanner</p>
+      <h1 id="page-title">Ready for a post-quantum future?</h1>
+      <p class="intro-copy">Check the certificate path and connection encryption seen by this scan.</p>
+      <form id="scan-form" class="scan-form">
+        <label class="visually-hidden" for="hostname">Website hostname</label>
+        <input id="hostname" name="hostname" type="text" inputmode="url" autocomplete="url" placeholder="example.com" maxlength="253" required>
+        <button class="button-primary" id="scan-button" type="submit">Scan website <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="form-hint">Enter a hostname only, such as example.com.</p>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section id="results" class="results" aria-labelledby="result-title" hidden>
+      <div class="results-heading">
+        <div><p class="eyebrow">Scan snapshot</p><h2 id="result-title" tabindex="-1">Results</h2></div>
+        <p id="result-meta" class="result-meta"></p>
+      </div>
+
+      <section class="summary-panel" aria-labelledby="summary-title">
+        <div><p class="eyebrow">Quick read</p><h3 id="summary-title">What we found</h3><p id="summary-copy" class="summary-copy"></p></div>
+        <div class="score-panel" aria-label="Two post-quantum transition signals">
+          <span class="small-label">TRANSITION SIGNALS</span>
+          <div id="score-number" class="score-number">—%</div>
+          <p id="score-caption" class="score-caption">Two checks appear after a scan.</p>
+          <svg class="visually-hidden" viewBox="0 0 100 100" aria-hidden="true"><circle id="score-ring" cx="50" cy="50" r="36"></circle></svg>
+          <div class="signal-list" aria-label="Signal breakdown">
+            <div class="signal-item"><div><span>Hybrid encryption</span><b id="hybrid-count">Unknown</b></div><div class="bar-track"><div id="hybrid-bar" class="bar-fill"></div></div><p id="hybrid-help">Not checked yet.</p></div>
+            <div class="signal-item"><div><span>Certificate path</span><b id="chain-count">Unknown</b></div><div class="bar-track"><div id="chain-bar" class="bar-fill"></div></div><p id="chain-help">Not checked yet.</p></div>
+          </div>
+          <p id="score-meaning" class="score-meaning">This is a score for two observations, not an overall security grade.</p>
+        </div>
+      </section>
+
+      <div class="section-heading"><h3>Three separate observations</h3><a href="/why.html">Why these checks? <span aria-hidden="true">↗</span></a></div>
+      <div id="findings" class="findings"></div>
+
+      <section id="share-certificate" class="share-certificate" aria-labelledby="share-title" hidden>
+        <div class="share-copy">
+          <p class="eyebrow">QuantumCheck scan certificate</p>
+          <h3 id="share-title">Positive transition signals observed</h3>
+          <p id="certificate-domain" class="certificate-domain"></p>
+          <p id="certificate-copy"></p>
+          <p id="certificate-key-note"></p>
+          <p id="certificate-stamp" class="certificate-stamp"></p>
+          <div class="button-row" id="share-actions"><button class="button-primary" id="print-certificate" type="button">Print / save PDF</button><button class="button-secondary" id="copy-summary" type="button">Copy summary</button></div>
+          <p id="share-note" class="share-note">This records specific scan observations. It is not a browser guarantee or a comprehensive security certification.</p>
+        </div>
+      </section>
+
+      <details class="technical-details">
+        <summary>Technical evidence</summary>
+        <div class="technical-content">
+          <h4>Presented certificate chain</h4>
+          <p class="detail-explainer">This is the chain returned to this scan. Browsers may build a different path.</p>
+          <div id="certificates" class="certificate-list"></div>
+          <h4>Key exchange probes</h4>
+          <p class="detail-explainer">The mixed-offer result describes the groups this scanner offered. Other clients can make different choices.</p>
+          <p id="probe-summary" class="probe-summary"></p>
+          <div id="probes" class="table-wrap"></div>
+        </div>
+      </details>
+      <p id="observation-notice" class="observation-notice"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer page-width">
+    <a href="/why.html">Why now</a>
+    <span>Point-in-time observations · no universal browser verdict</span>
+    <a href="/fonts/OFL.txt">Necto Mono · SIL Open Font License</a>
+  </footer>
+  <script src="/scanner-ui.js" defer></script>
+</body>
+</html>
