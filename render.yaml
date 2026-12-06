@@ -4,8 +4,7 @@ services:
     runtime: docker
     plan: free
     branch: main
-    rootDir: QuantumCheck
-    dockerfilePath: ./Dockerfile
-    dockerContext: .
+    dockerfilePath: ./QuantumCheck/Dockerfile
+    dockerContext: ./QuantumCheck
     healthCheckPath: /actuator/health
     autoDeploy: true
